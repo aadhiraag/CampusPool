@@ -1,0 +1,31 @@
+.auth-container {
+  width: 360px;
+  margin: 80px auto;
+  padding: 22px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 12px;
+  text-align: center;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.auth-container input, .auth-container textarea, .auth-container select {
+  width: 92%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+}
+
+.auth-container button {
+  width: 96%;
+  padding: 12px;
+  margin-top: 12px;
+  background: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.auth-link { color: #ffd070; font-weight: 600; text-decoration: none; }
